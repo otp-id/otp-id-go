@@ -33,7 +33,7 @@ func TestCreateTopup(t *testing.T) {
 func TestCreateTopupInvalidAmount(t *testing.T) {
 	c := newTestClient(t, func(w http.ResponseWriter, r *http.Request) {
 		w.WriteHeader(http.StatusBadRequest)
-		w.Write([]byte(`{"success":false,"data":null,"error":{"code":"VALIDATION_ERROR","message":"amount must be one of 10000, 100000, 500000, 1000000, 2000000"}}`))
+		w.Write([]byte(`{"success":false,"data":null,"error":{"code":"VALIDATION_ERROR","message":"amount must be one of 10000, 100000, 500000, 1000000, 2000000, 5000000"}}`))
 	})
 	_, err := c.CreateTopup(context.Background(), CreateTopupParams{Amount: 12345, PaymentMethodID: 3})
 	apiErr, ok := err.(*APIError)
