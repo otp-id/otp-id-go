@@ -8,7 +8,7 @@ import (
 // CreateTopupParams is the request body for POST /v3/topups.
 type CreateTopupParams struct {
 	// Amount is the credit package in rupiah. The server accepts exactly:
-	// 10000, 100000, 500000, 1000000, 2000000.
+	// 10000, 100000, 500000, 1000000, 2000000, 5000000.
 	Amount int `json:"amount"`
 	// PaymentMethodID selects the payment method for the invoice.
 	PaymentMethodID int `json:"payment_method_id"`

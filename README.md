@@ -156,7 +156,7 @@ acc, _ := client.Account(ctx)
 fmt.Println("balance:", acc.Saldo)
 
 topup, _ := client.CreateTopup(ctx, otpid.CreateTopupParams{
-	Amount:          100000, // 10000 | 100000 | 500000 | 1000000 | 2000000
+	Amount:          100000, // 10000 | 100000 | 500000 | 1000000 | 2000000 | 5000000
 	PaymentMethodID: 3,
 })
 fmt.Println("pay at:", topup.PaymentURL)
